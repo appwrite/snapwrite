@@ -50,7 +50,7 @@ importers:
         version: 6.44.2
       '@iconify-json/tabler':
         specifier: ^1.1.95
-        version: 1.2.47
+        version: 1.2.48
       '@lezer/common':
         specifier: ^1.2.1
         version: 1.5.7
@@ -704,8 +704,8 @@ packages:
     resolution: {integrity: sha512-93zYdMES/c1D69yZiKDBj0V24vqNzB/koF26KPaagAfd3P/4gUlh3Dys5ogAK+Exi9QyzlD8x/08Zt7wIKcDcA==}
     deprecated: Use @eslint/object-schema instead
 
-  '@iconify-json/tabler@1.2.47':
-    resolution: {integrity: sha512-WwdoigbGoDtA6BBSSprYMVOMZIBqAGfDAqc64d2Vzl6iln/F6Rvcto6gQJ8K5pjEiSDlRnwYIUcDSa9+c2SXNw==}
+  '@iconify-json/tabler@1.2.48':
+    resolution: {integrity: sha512-ch46eIJ82lWPNML3IKjBlxRwJI1iHyllP/zJFphANyBsS2EWDntL+pRe7G0Cn7/46wJ0zgZiJqp84o/WHF3Eug==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -2516,7 +2516,7 @@ snapshots:
 
   '@humanwhocodes/object-schema@2.0.3': {}
 
-  '@iconify-json/tabler@1.2.47':
+  '@iconify-json/tabler@1.2.48':
     dependencies:
       '@iconify/types': 2.0.0
 
