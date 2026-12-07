@@ -40,7 +40,7 @@
 		"dom-to-image": "^2.6.0",
 		"dom-to-image-more": "^3.2.0",
 		"eslint": "^8.51.0",
-		"eslint-config-prettier": "^8.5.0",
+		"eslint-config-prettier": "^10.0.0",
 		"eslint-plugin-svelte": "^2.34.0",
 		"prettier": "^2.8.0",
 		"prettier-plugin-svelte": "^2.10.1",
