@@ -106,11 +106,11 @@ importers:
         specifier: ^2.34.0
         version: 2.46.1(eslint@8.57.1(supports-color@7.2.0))(svelte@4.2.20)
       prettier:
-        specifier: ^2.8.0
-        version: 2.8.8
+        specifier: ^3.0.0
+        version: 3.10.2
       prettier-plugin-svelte:
         specifier: ^2.10.1
-        version: 2.10.1(prettier@2.8.8)(svelte@4.2.20)
+        version: 2.10.1(prettier@3.10.2)(svelte@4.2.20)
       sass:
         specifier: ^1.69.4
         version: 1.108.2
@@ -1776,9 +1776,9 @@ packages:
       prettier: ^1.16.4 || ^2.0.0
       svelte: ^3.2.0 || ^4.0.0-next.0
 
-  prettier@2.8.8:
-    resolution: {integrity: sha512-tdN8qQGvNjw4CHbY+XXk0JgCXn9QiF21a55rBe5LJAU+kDyC4WQn4+awm2Xfk2lQMk5fKup9XgzTZtGkjBdP9Q==}
-    engines: {node: '>=10.13.0'}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+    engines: {node: '>=14'}
     hasBin: true
 
   punycode@2.3.1:
@@ -3780,12 +3780,12 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-svelte@2.10.1(prettier@2.8.8)(svelte@4.2.20):
+  prettier-plugin-svelte@2.10.1(prettier@3.10.2)(svelte@4.2.20):
     dependencies:
-      prettier: 2.8.8
+      prettier: 3.10.2
       svelte: 4.2.20
 
-  prettier@2.8.8: {}
+  prettier@3.10.2: {}
 
   punycode@2.3.1: {}
 
