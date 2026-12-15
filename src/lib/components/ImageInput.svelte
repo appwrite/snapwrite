@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { getImageFromDisk } from '$lib/utils/getImageFromDisk';
+	import { getImageFromDisk } from '#lib/utils/getImageFromDisk.ts';
 	import { melt } from '@melt-ui/svelte';
 	import Tooltip from './Tooltip.svelte';
 
@@ -20,7 +20,7 @@
 			value = await getImageFromDisk();
 		}}
 	>
-		<span class="block i-tabler-photo" aria-hidden />
+		<span class="block i-tabler-photo" aria-hidden="true"></span>
 	</button>
 	<p slot="tooltip">Upload custom image</p>
 </Tooltip>

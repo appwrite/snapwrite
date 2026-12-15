@@ -1,5 +1,5 @@
 // uno.config.ts
-import { DynamicMatcher, Rule, defineConfig, presetIcons, presetUno } from 'unocss';
+import { type DynamicMatcher, type Rule, defineConfig, presetIcons, presetUno } from 'unocss';
 
 function pxToRem(num: number) {
 	return `${num / 16}rem`;

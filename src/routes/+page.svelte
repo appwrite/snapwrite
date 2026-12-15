@@ -2,15 +2,15 @@
 	import CodeMirror, {
 		languagePresets,
 		type LanguagePreset
-	} from '$lib/components/CodeMirror.svelte';
-	import Combobox from '$lib/components/Combobox.svelte';
-	import ImageInput from '$lib/components/ImageInput.svelte';
-	import Popover from '$lib/components/Popover.svelte';
-	import Select from '$lib/components/Select.svelte';
-	import Slider from '$lib/components/Slider.svelte';
-	import Tooltip from '$lib/components/Tooltip.svelte';
-	import { IS_DEV } from '$lib/constants';
-	import { save, toImage } from '$lib/utils/toImage';
+	} from '#lib/components/CodeMirror.svelte';
+	import Combobox from '#lib/components/Combobox.svelte';
+	import ImageInput from '#lib/components/ImageInput.svelte';
+	import Popover from '#lib/components/Popover.svelte';
+	import Select from '#lib/components/Select.svelte';
+	import Slider from '#lib/components/Slider.svelte';
+	import Tooltip from '#lib/components/Tooltip.svelte';
+	import { IS_DEV } from '#lib/constants.ts';
+	import { save, toImage } from '#lib/utils/toImage.ts';
 	import { melt, type SelectOption } from '@melt-ui/svelte';
 	import { tick } from 'svelte';
 	import { fly } from 'svelte/transition';
@@ -78,7 +78,6 @@
 
 	let bg = bgOptions[0].value;
 	let customBg: string | null = null;
-
 
 	// Rendered Image URL (theme + background)
 	$: renderedImage = '/images' + bgTheme + bg;
@@ -257,9 +256,13 @@
 				let:trigger
 				use:melt={trigger}
 				class="button !absolute right-0 translate-x-1/2 top-1/2 -translate-y-1/2 !p-10"
+				aria-label="{hideSidebar ? 'Expand' : 'Collapse'} sidebar"
 				on:click={() => (hideSidebar = !hideSidebar)}
 			>
-				<div class="i-tabler-chevron-left transition duration-200" class:rotate-180={hideSidebar} />
+				<div
+					class="i-tabler-chevron-left transition duration-200"
+					class:rotate-180={hideSidebar}
+				></div>
 			</button>
 			<p slot="tooltip">{hideSidebar ? 'Expand' : 'Collapse'} Sidebar</p>
 		</Tooltip>
@@ -288,7 +291,7 @@
 					<span
 						class="inline-block text-16
 						{trueRatio === frameRatio ? 'i-tabler-check bg-mint-500' : 'i-tabler-x bg-red-500'}"
-					/>
+					></span>
 				</div>
 			{/key}
 		</div>
@@ -301,9 +304,9 @@
 		>
 			<div class="code-window" style:--p-scale={scale}>
 				<div class="flex gap-8 mis-8">
-					<div class="square-12 bg-#EC6A5E rounded-full" />
-					<div class="square-12 bg-#F5BF4F rounded-full" />
-					<div class="square-12 bg-#61C554 rounded-full" />
+					<div class="square-12 bg-#EC6A5E rounded-full"></div>
+					<div class="square-12 bg-#F5BF4F rounded-full"></div>
+					<div class="square-12 bg-#61C554 rounded-full"></div>
 				</div>
 				<div class="editor mbs-16">
 					<CodeMirror
