@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { simpleUID } from '$lib/utils/simpleUID';
+	import { simpleUID } from '#lib/utils/simpleUID.ts';
 	import { createLabel, melt } from '@melt-ui/svelte';
 
 	const {

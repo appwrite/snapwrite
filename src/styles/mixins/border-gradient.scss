@@ -4,7 +4,9 @@
 	inset: 0;
 	border-radius: var(--p-border-radius);
 	border: var(--p-border-size, 1px) solid transparent;
-	-webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+	-webkit-mask:
+		linear-gradient(#fff 0 0) padding-box,
+		linear-gradient(#fff 0 0);
 	-webkit-mask-composite: destination-out;
 	mask-composite: exclude;
 	pointer-events: none;

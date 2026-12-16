@@ -85,11 +85,11 @@
 
 	<button use:melt={$trigger}>
 		{#if selectedOption?.icon}
-			<span class="{selectedOption.icon} pointer-events-none" aria-hidden="true" />
+			<span class="{selectedOption.icon} pointer-events-none" aria-hidden="true"></span>
 		{/if}
 		<span class="pointer-events-none select-none">{$selectedLabel}</span>
 
-		<div class="i-tabler-chevron-down pointer-events-none" aria-hidden="true" />
+		<div class="i-tabler-chevron-down pointer-events-none" aria-hidden="true"></div>
 	</button>
 </div>
 
@@ -102,10 +102,10 @@
 					{#each group.options as option}
 						<button use:melt={$optionEl(option)}>
 							{#if option.icon}
-								<span class={option.icon} aria-hidden="true" />
+								<span class={option.icon} aria-hidden="true"></span>
 							{/if}
 							<span class="capitalize">{option.label}</span>
-							<div class="icon i-tabler-check" />
+							<div class="icon i-tabler-check"></div>
 						</button>
 					{/each}
 				</div>
@@ -118,7 +118,7 @@
 					{#each group.options as option}
 						<button use:melt={$optionEl(option)}>
 							{#if option.icon}
-								<span class={option.icon} aria-hidden="true" />
+								<span class={option.icon} aria-hidden="true"></span>
 							{/if}
 							<span class="capitalize">{option.label}</span>
 						</button>

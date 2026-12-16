@@ -106,7 +106,7 @@
 		<div
 			class="i-tabler-chevron-down absolute right-8 top-1/2 z-10 -translate-y-1/2 pointer-events-none"
 			aria-hidden="true"
-		/>
+		></div>
 	</div>
 </div>
 
@@ -120,10 +120,10 @@
 						{#each group.options as option}
 							<button use:melt={$optionEl(option)}>
 								{#if option.icon}
-									<span class={option.icon} aria-hidden="true" />
+									<span class={option.icon} aria-hidden="true"></span>
 								{/if}
 								<span class="capitalize">{option.label}</span>
-								<div class="icon i-tabler-check" />
+								<div class="icon i-tabler-check"></div>
 							</button>
 						{/each}
 					</div>
@@ -136,7 +136,7 @@
 						{#each group.options as option}
 							<button use:melt={$optionEl(option)}>
 								{#if option.icon}
-									<span class={option.icon} aria-hidden="true" />
+									<span class={option.icon} aria-hidden="true"></span>
 								{/if}
 								<span class="capitalize">{option.label}</span>
 							</button>
@@ -150,7 +150,7 @@
 				<!-- <div class="flex flex-col">
 				<button use:melt={$optionEl({ value: $inputValue, label: $inputValue })}>
 					<span class="capitalize">{`Custom: "${$inputValue}"`}</span>
-					<div class="icon i-tabler-check" />
+					<div class="icon i-tabler-check"></div>
 				</button>
 			</div> -->
 			{/if}

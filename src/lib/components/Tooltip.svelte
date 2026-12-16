@@ -62,7 +62,7 @@
 
 {#if $open && !disabled}
 	<div use:melt={$content} class="tooltip" transition:fly={flyParams}>
-		<div use:melt={$arrow} />
+		<div use:melt={$arrow}></div>
 		<slot name="tooltip" />
 	</div>
 {/if}

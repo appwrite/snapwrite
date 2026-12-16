@@ -32,8 +32,9 @@
 	);
 
 	background-color: var(--color-greyscale-800);
-	transition-property: color, background-color, border-color, outline-color, text-decoration-color,
-		fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+	transition-property:
+		color, background-color, border-color, outline-color, text-decoration-color, fill, stroke,
+		opacity, box-shadow, transform, filter, backdrop-filter;
 	transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 	transition-duration: 150ms;
 	cursor: pointer;
@@ -107,7 +108,8 @@
 
 		&:where(:focus-visible):not(:disabled) {
 			background: rgba(253, 54, 110, 0.04);
-			box-shadow: 0px 0px 0px 4px rgba(253, 54, 110, 0.16),
+			box-shadow:
+				0px 0px 0px 4px rgba(253, 54, 110, 0.16),
 				0px -6px 10px 0px rgba(253, 54, 110, 0.08) inset;
 		}
 	}
