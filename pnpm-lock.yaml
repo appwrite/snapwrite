@@ -103,8 +103,8 @@ importers:
         specifier: ^8.51.0
         version: 8.57.1(supports-color@7.2.0)
       eslint-config-prettier:
-        specifier: ^8.5.0
-        version: 8.10.2(eslint@8.57.1(supports-color@7.2.0))
+        specifier: ^10.0.0
+        version: 10.2.0(eslint@8.57.1(supports-color@7.2.0))
       eslint-plugin-svelte:
         specifier: ^2.34.0
         version: 2.46.1(eslint@8.57.1(supports-color@7.2.0))(svelte@5.61.1)
@@ -1031,8 +1031,8 @@ packages:
     peerDependencies:
       eslint: '>=6.0.0'
 
-  eslint-config-prettier@8.10.2:
-    resolution: {integrity: sha512-/IGJ6+Dka158JnP5n5YFMOszjDWrXggGz1LaK/guZq9vZTmniaKlHcsscvkAhn9y4U+BU3JuUdYvtAMcv30y4A==}
+  eslint-config-prettier@10.2.0:
+    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -2748,7 +2748,7 @@ snapshots:
       eslint: 8.57.1(supports-color@7.2.0)
       semver: 7.8.6
 
-  eslint-config-prettier@8.10.2(eslint@8.57.1(supports-color@7.2.0)):
+  eslint-config-prettier@10.2.0(eslint@8.57.1(supports-color@7.2.0)):
     dependencies:
       eslint: 8.57.1(supports-color@7.2.0)
 
