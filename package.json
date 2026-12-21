@@ -48,7 +48,7 @@
 		"sass": "^1.69.4",
 		"svelte": "^5.57.1",
 		"svelte-check": "^4.3.4",
-		"svelte-sonner": "^0.3.13",
+		"svelte-sonner": "^1.0.0",
 		"tslib": "^2.6.2",
 		"typescript": "^6.0.0",
 		"unocss": "^66.0.0",
